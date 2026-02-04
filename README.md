@@ -110,27 +110,6 @@ smart-pricing-engine/
 ```
 
 
-## 💻 Usage
-
-### Training the Model
-
-```python
-# 1. Mount Google Drive (if using Colab)
-from google.colab import drive
-drive.mount('/content/drive')
-
-# 2. Set working directory
-GDRIVE_PATH = '/content/drive/MyDrive/ML_Price_Prediction'
-
-# 3. Place train.csv and test.csv in GDRIVE_PATH
-
-# 4. Run the notebook cells sequentially
-# - Feature extraction (~10 min)
-# - Feature encoding (~5 min)
-# - Model training (~35 min)
-# - Generate predictions (~5 min)
-```
-
 ### Making Predictions
 
 ```python
